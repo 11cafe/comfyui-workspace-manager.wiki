@@ -4,8 +4,8 @@
   <img src="https://animeartmagazine.com/wp-content/uploads/2022/05/discord-button600.webp" alt="Join Discord" width="120"/>
 </a>
 
-### Workspace management
-- 🗂️Folders
+### 🗂️Workspace management
+- 📂Folders
 - Workspace local disk directory
 - 🏷️Tags
 - Bulk import
@@ -15,15 +15,15 @@
 
 ---
 
-### Workflow management
+### 🕹️Workflow management
 - Saving
 - Version control
-- Gallery
+- 🖼️Gallery
 - Duplicate / Save As
 
 ---
 
-### Settings
+### ⚙️Settings
 - Dark/Light Mode
 - Set Workspace local disk directory
 
