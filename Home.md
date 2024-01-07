@@ -18,7 +18,7 @@
 ### 🕹️Workflow management
 - Saving
 - Version control
-- 🖼️Gallery
+- 🖼️Gallery and cover photo
 - Duplicate / Save As
 
 ---
